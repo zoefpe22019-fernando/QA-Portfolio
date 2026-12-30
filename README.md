@@ -142,7 +142,7 @@ Este proyecto demuestra mi capacidad para ejecutar pruebas de API, analizar resp
 
 ### Evidencias del proyecto
 
-- [Documentación y evidencias de pruebas REST API](Urban-Grocers.pdf.pdf)
+- [Documentación y evidencias de pruebas REST API](Urban-Grocers.pdf)
 
 ---
 
